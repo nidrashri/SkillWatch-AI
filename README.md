@@ -79,23 +79,23 @@ streamlit run app.py
 - Smart notifications.
 - Exportable performance reports.
 
-##  Developer
-Built as a portfolio project to explore learning analytics, data visualization, and intelligent decision-support systems.
-
 
 ## Application Preview
 
-### 1. Add Skills
-![Add Skills](assets/add-skills.png)
+### Dashboard
+![Dashboard](assets/dashboard.png)
 
-### 2. Assessments
+### Add Skills
+![Add Skills](assets/add_skill.png)
+
+### Assessments
 ![Assessments](assets/assessments.png)
 
-### 3. Analytics Dashboard
+### Analytics Overview
 ![Analytics Overview](assets/analytics1.png)
 
-### 4. Analytics Performance
-![Analytics Performance](assets/analytics2.png)
+### Performance Analysis
+![Performance Analysis](assets/analytics2.png)
 
-### 5. Detailed Skill Report
-![Detailed Skill Report](assets/analytics3.png)
+### Detailed Skill Report
+![Detailed Report](assets/analytics3.png)
