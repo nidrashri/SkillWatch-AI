@@ -1,12 +1,12 @@
-# 🎯 SkillWatch AI
+#  SkillWatch AI
 ### Early Warning System for Skill Decay
 
 **SkillWatch AI** is a Python-based skill intelligence dashboard that helps learners track their skills, monitor assessment performance, and identify potential skill decline.
 
-## 💡 Problem Statement
+##  Problem Statement
 People learn many technical skills but often forget or lose proficiency when they don't practice regularly. Most learning platforms track progress but don't actively highlight potential skill decay.
 
-## 🚀 Key Features
+##  Key Features
 - Add and manage technical skills.
 - Record skill assessment scores.
 - Track performance over time.
@@ -15,21 +15,21 @@ People learn many technical skills but often forget or lose proficiency when the
 - Generate personalized revision recommendations.
 - Visualize learning analytics.
 
-## 🛠️ Tech Stack
+##  Tech Stack
 - Python
 - Streamlit
 - SQLite
 - Pandas
 - Plotly
 
-## 🧠 How It Works
+##  How It Works
 1. Users add their technical skills.
 2. Users record assessment scores.
 3. The system analyzes recent performance.
 4. A priority score highlights skills needing attention.
 5. The dashboard displays insights and recommendations.
 
-## 📂 Project Structure
+##  Project Structure
 ```text
 Skill-Decay-Early-Warning-System/
 ├── assets/
@@ -45,7 +45,7 @@ Skill-Decay-Early-Warning-System/
 └── requirements.txt
 ```
 
-## ▶️ Installation and Setup
+## Installation and Setup
 
 ```bash
 git clone YOUR_GITHUB_REPOSITORY_URL
@@ -72,7 +72,7 @@ Run the application:
 streamlit run app.py
 ```
 
-## 🔮 Future Improvements
+##  Future Improvements
 - AI-powered personalized revision plans.
 - Predictive skill-decay analysis.
 - Learning habit tracking.
